@@ -6,6 +6,7 @@ import Home from './Home.jsx';
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import Create from './Create.jsx';
 import BlogsDetails from './BlogsDetails.jsx';
+import NotFound  from './notFound.jsx';
 
 function App() {
 
@@ -22,6 +23,7 @@ function App() {
             <Route exact path='/' element={<Home />}/>
             <Route path='/create' element={<Create />}/>
             <Route path='/blogs/:id' element={<BlogsDetails />}/>
+            <Route path='*' element={<NotFound />}/>
           </Routes>
           {/* <Home /> */}
         </div>
